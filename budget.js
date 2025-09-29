@@ -132,7 +132,7 @@ function addExpense(){
     if (!confirmDelete) {
         return;
     }
-        localStorage.clear()
+        sessionStorage.removeItem("activeUser")
         balance = 0;
         totalIncome = 0;
         totalExpense = 0;
